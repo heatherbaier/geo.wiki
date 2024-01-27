@@ -6,7 +6,7 @@ Once your pull request with your cleaned file is approved & merged into the main
 
 You will be prompted for the password - get that from Heather.
 
-**2. Once logged in, log into the database: **
+**2. Once logged in, log into the database:**
 
 ```sql -U globaled -d globaled_geo```
 
