@@ -16,7 +16,7 @@ You'll be prompted for the password again.
 
 * Basic data files: '<ISO>_basic.csv'
 
-CREATE TABLE <ISO>_basic (
+```CREATE TABLE <ISO>_basic (
         geo_id VARCHAR NOT NULL, 
         deped_id VARCHAR,
         school_name VARCHAR,
@@ -25,7 +25,7 @@ CREATE TABLE <ISO>_basic (
         adm1 VARCHAR,
         adm2 VARCHAR,
         adm3 VARCHAR
-);
+);```
 
 * Coordinate files: <ISO>.csv
 
