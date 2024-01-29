@@ -8,7 +8,7 @@ You will be prompted for the password - get that from Heather.
 
 **2. Once logged in, log into the database:**
 
-```sql -U globaled -d globaled_geo```
+```psql -U globaled -d globaled_geo```
 
 You'll be prompted for the password again.
 
