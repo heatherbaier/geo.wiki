@@ -1,3 +1,8 @@
-Home
-Team Instructions
-Team Instructions: Uploading a CSV to the PostgreSQL Database
+<ul>
+<li>Home</li>
+  <li>Team Instructions
+    <ul>
+      <li>Uploading a CSV to the PostgreSQL Database</li>
+    </ul>
+</li>
+</ul>
