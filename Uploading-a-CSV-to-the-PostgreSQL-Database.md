@@ -29,6 +29,22 @@ CREATE TABLE <ISO>_basic (
 );
 ```
 
+* Personnel data files: '<ISO>_personnel.csv'
+
+```
+CREATE TABLE <ISO>_personnel (
+        geo_id VARCHAR NOT NULL, 
+        year VARCHAR NOT NULL, 
+        deped_id VARCHAR,
+        total_teacher_male VARCHAR, 
+        total_teacher_female VARCHAR, 
+        total_teachers VARCHAR,
+        total_student_male VARCHAR,
+        total_student_female VARCHAR,
+        total_student_enrollment VARCHAR
+);
+```
+
 * Coordinate files: <ISO>.csv
 
 **3. Check for any error messages. If the table has been successfully created, upload the CSV file to the server. On you local machine, run the following line:**
