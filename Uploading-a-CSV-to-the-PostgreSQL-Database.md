@@ -45,6 +45,26 @@ CREATE TABLE <ISO>_personnel (
 );
 ```
 
+* Resource data files: '<ISO>_resources.csv'
+
+
+```
+CREATE TABLE <ISO>_resources (
+	geo_id VARCHAR NOT NULL, 
+	year VARCHAR NOT NULL, 
+	deped_id VARCHAR,
+	water VARCHAR,
+	internet VARCHAR,
+	electricity VARCHAR,
+	computers VARCHAR,
+	disability_infrastructure VARCHAR,
+	sanitation_facilities VARCHAR,
+	ss_sanitation_facilities VARCHAR,
+	handwashing_facilities VARCHAR
+);
+
+```
+
 * Coordinate files: <ISO>.csv
 
 **3. Check for any error messages. If the table has been successfully created, upload the CSV file to the server. On you local machine, run the following line:**
