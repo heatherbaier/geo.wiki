@@ -14,10 +14,10 @@ You'll be prompted for the password again.
 
 **3. Use one of the below SQL statements to create the table in the database:**
 
-* Basic data files: '<ISO>_basic.csv'
+* Basic data files: '<ISO>_geo.csv'
 
 ```
-CREATE TABLE <ISO>_basic (
+CREATE TABLE <ISO>_geo (
         geo_id VARCHAR NOT NULL, 
         deped_id VARCHAR,
         school_name VARCHAR,
@@ -25,7 +25,9 @@ CREATE TABLE <ISO>_basic (
         adm0 VARCHAR,
         adm1 VARCHAR,
         adm2 VARCHAR,
-        adm3 VARCHAR
+        adm3 VARCHAR,
+        longitude VARCHAR,
+        latitude VARCHAR
 );
 ```
 
