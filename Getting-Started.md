@@ -31,7 +31,6 @@ Columns
 
 The first thing you will look at is the task name. There are 3 main task types:  
 
-
 * Create ID's
     - Description: This will involve creating an output file for the database called <ISO>_geo as well as a shapefile and zipfile. This is the foundational geographic information for a school's countries and this will add the country to our database. It's not a hard task, but you'll need to load the files into QGIS to ensure the coordinates are accurate.
     - Script example: https://github.com/heatherbaier/geo/blob/master/scripts/geo/bol_geo.py
