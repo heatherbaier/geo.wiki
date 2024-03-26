@@ -53,14 +53,14 @@ Click the dropdown arrow in the Assignee column and assign yourself to the task!
 **3. Mark the task as 'In Progress'
 Click the dropdown arrow in the Status column and switch it to 'In Progress'
 
-**3. Complete the task**
+**4. Complete the task**
 * Check to see if there are any branches already associated with the issue: if there are, reach out to the team and see if someone has already done work on it.
     - ```gh issue develop --list <issue_numer>```
 * Create a branch for the issue based on the current master branch and switch to it
 - ```gh issue develop <issue_numer> --base master --checkout```
 
 
-**3. Create a Pull Request when finished 
+**5. Create a Pull Request when finished 
 When you are finished with a task, first click the dropdown arrow in the Status column and switch it to 'In Review'
 
 Next, create a pull request with your changes following the instructions below:
