@@ -65,7 +65,9 @@ When you are finished with a task, first click the dropdown arrow in the Status 
 
 Next, create a pull request with your changes following the instructions below:
 
-<img width="1436" alt="Screenshot 2024-03-26 at 1 48 45 PM" src="https://github.com/heatherbaier/geo/assets/44214106/15f2406a-64ce-468c-b0fa-3d6ba11df719">
+
+![316982565-15f2406a-64ce-468c-b0fa-3d6ba11df719](https://github.com/heatherbaier/geo/assets/44214106/956c48ea-7b09-4b45-ad67-398c8ae81060)
+
 
 1. Navigate to the 
 
