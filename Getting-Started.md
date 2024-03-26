@@ -69,6 +69,9 @@ Next, create a pull request with your changes following the instructions below:
 ![316982565-15f2406a-64ce-468c-b0fa-3d6ba11df719](https://github.com/heatherbaier/geo/assets/44214106/956c48ea-7b09-4b45-ad67-398c8ae81060)
 
 
-1. Navigate to the 
+1. Navigate to the main GEO Github page and Click on Pull Requests in the top tabs (highlighted in pink in the image above). 
+2. Click on New Pull Request (highlighted in blue in the image above)
+3. Click on your branch and follow the remaining instructions
+
 
 
