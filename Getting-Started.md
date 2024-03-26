@@ -50,6 +50,9 @@ The first thing you will look at is the task name. There are 3 main task types:
 **2. Assign yourself to a task**
 Click the dropdown arrow in the Assignee column and assign yourself to the task!
 
+**3. Mark the task as 'In Progress'
+Click the dropdown arrow in the Status column and switch it to 'In Progress'
+
 **3. Complete the task**
 * Check to see if there are any branches already associated with the issue: if there are, reach out to the team and see if someone has already done work on it.
     - ```gh issue develop --list <issue_numer>```
@@ -57,4 +60,13 @@ Click the dropdown arrow in the Assignee column and assign yourself to the task!
 - ```gh issue develop <issue_numer> --base master --checkout```
 
 
-## Specific instructions for tasks
+**3. Create a Pull Request when finished 
+When you are finished with a task, first click the dropdown arrow in the Status column and switch it to 'In Review'
+
+Next, create a pull request with your changes following the instructions below:
+
+<img width="1436" alt="Screenshot 2024-03-26 at 1 48 45 PM" src="https://github.com/heatherbaier/geo/assets/44214106/15f2406a-64ce-468c-b0fa-3d6ba11df719">
+
+1. Navigate to the 
+
+
